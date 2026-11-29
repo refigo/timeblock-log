@@ -1,0 +1,99 @@
+{
+  "session_id": "2026-11-29-2057-I-gHDti5NXQ",
+  "verified_at": "2026-11-29T21:11:53+09:00",
+  "daystamp": "2026-11-29",
+  "verified_minutes": 34.3,
+  "presence_minutes": 34.3,
+  "window": null,
+  "window_ok": true,
+  "setting": null,
+  "broadcast_started_at": "2026-11-29T20:22",
+  "broadcast_id": "I-gHDti5NXQ",
+  "claim_start": 0,
+  "claim_end": 2058,
+  "frames_outside_claim": 0,
+  "duration": 2058,
+  "title": "20261129-livework",
+  "seed": 962398241,
+  "model": "gpt-5.4-mini",
+  "judge_model": "claude-code:claude-opus-5",
+  "code_fingerprint_at_start": "ae3cecdf3eea5b2a",
+  "code_fingerprint_at_verify": "ae3cecdf3eea5b2a",
+  "timestamps": [
+    108,
+    287,
+    427,
+    491,
+    677,
+    780,
+    930,
+    1092,
+    1110
+  ],
+  "counts": {
+    "present": 9,
+    "absent": 0,
+    "ambiguous": 0
+  },
+  "presence_ratio": 1.0,
+  "threshold": 0.7,
+  "tier": "T2",
+  "passed": true,
+  "frames": [
+    {
+      "index": 0,
+      "verdict": "present",
+      "why": "A person in a dark Nike cap and grey jacket fills the center of the frame, face toward the camera, with a blurred interior behind them.",
+      "at": "1:48"
+    },
+    {
+      "index": 1,
+      "verdict": "present",
+      "why": "Same capped person seated facing the camera, head and torso clearly visible against a lit wall and blurred room.",
+      "at": "4:47"
+    },
+    {
+      "index": 2,
+      "verdict": "present",
+      "why": "Person visible head-on, holding a clear cup with a red straw up toward their mouth; face and hand both in frame.",
+      "at": "7:07"
+    },
+    {
+      "index": 3,
+      "verdict": "present",
+      "why": "Close framing of the person's face under the cap, with a raised fist and a black-strapped watch on the forearm.",
+      "at": "8:11"
+    },
+    {
+      "index": 4,
+      "verdict": "present",
+      "why": "Person centered in a slightly soft frame, face under the cap and shoulders in a grey jacket clearly visible.",
+      "at": "11:17"
+    },
+    {
+      "index": 5,
+      "verdict": "present",
+      "why": "Face under the cap is centered and looking toward the camera, torso and open jacket visible.",
+      "at": "13:00"
+    },
+    {
+      "index": 6,
+      "verdict": "present",
+      "why": "Person seated facing the camera, sipping through a red straw from a cup held in one hand; face and arm in frame.",
+      "at": "15:30"
+    },
+    {
+      "index": 7,
+      "verdict": "present",
+      "why": "Same person in frame, cup with red straw at their mouth, hand and face clearly visible.",
+      "at": "18:12"
+    },
+    {
+      "index": 8,
+      "verdict": "present",
+      "why": "Person in the cap and grey shirt sipping from the cup, face and hand plainly visible against the lit wall.",
+      "at": "18:30"
+    }
+  ],
+  "summary": "All nine frames clearly show the same capped person facing the camera in a bright interior with other people blurred in the background. Several frames catch them drinking from a cup with a red straw, and one shows a raised hand and wristwatch, but in every frame they are in the shot. No gaps or unreadable frames."
+}
