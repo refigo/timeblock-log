@@ -1,0 +1,141 @@
+{
+  "session_id": "2026-12-01-2216-GKlmmb8iYv4",
+  "verified_at": "2026-12-01T23:19:53+09:00",
+  "daystamp": "2026-12-01",
+  "verified_minutes": 47.7,
+  "presence_minutes": 47.7,
+  "window": null,
+  "window_ok": true,
+  "setting": null,
+  "broadcast_started_at": "2026-12-01T21:51",
+  "broadcast_id": "GKlmmb8iYv4",
+  "claim_start": 1264,
+  "claim_end": 4124,
+  "frames_outside_claim": 4,
+  "duration": 4124,
+  "title": "20261201-livework",
+  "seed": 3426629092,
+  "model": "gpt-5.4-mini",
+  "judge_model": "claude-code:claude-opus-5",
+  "code_fingerprint_at_start": "ae3cecdf3eea5b2a",
+  "code_fingerprint_at_verify": "ae3cecdf3eea5b2a",
+  "timestamps": [
+    375,
+    591,
+    710,
+    941,
+    1264,
+    1471,
+    1684,
+    1948,
+    2264,
+    2450,
+    2916,
+    3121,
+    3399,
+    3592,
+    3838
+  ],
+  "counts": {
+    "present": 11,
+    "absent": 0,
+    "ambiguous": 0
+  },
+  "presence_ratio": 1.0,
+  "threshold": 0.7,
+  "tier": "T2",
+  "passed": true,
+  "frames": [
+    {
+      "index": 0,
+      "verdict": "absent",
+      "why": "Clear, readable view of a room corner: wall-mounted air conditioner, curtains, a white shelving unit, a drying rack with clothes, and a dark cushion. No person anywhere in the frame.",
+      "at": "6:15"
+    },
+    {
+      "index": 1,
+      "verdict": "absent",
+      "why": "Same readable room view — air conditioner, curtain rail, clothes piled on a rack, white panel and dark cushion. No person visible.",
+      "at": "9:51"
+    },
+    {
+      "index": 2,
+      "verdict": "ambiguous",
+      "why": "Mostly the same clear room corner, but at the right edge there is an indistinct pale shape among the hanging clothes that could be a shoulder or just fabric; the crop and blur there do not settle whether someone is in the shot.",
+      "at": "11:50"
+    },
+    {
+      "index": 3,
+      "verdict": "ambiguous",
+      "why": "Room corner with the air conditioner and curtains is readable, but the right side is a motion-smeared blur of dark clothing and a pale streak — it cannot be told apart from a moving person at that edge.",
+      "at": "15:41"
+    },
+    {
+      "index": 4,
+      "verdict": "present",
+      "why": "A person in a grey t-shirt, seen from behind and slightly above, fills the right side of the frame with the back of their head and shoulders clearly visible.",
+      "at": "21:04"
+    },
+    {
+      "index": 5,
+      "verdict": "present",
+      "why": "A person's head, face and upper torso in a grey shirt face the camera, with a bookshelf behind them and something thin held at their mouth.",
+      "at": "24:31"
+    },
+    {
+      "index": 6,
+      "verdict": "present",
+      "why": "Face and shoulders clearly in frame, one hand raised near the chin, bookshelf and shelving in the background.",
+      "at": "28:04"
+    },
+    {
+      "index": 7,
+      "verdict": "present",
+      "why": "Person's face centered in frame with a hand raised to the mouth, seated against a chair headrest with books behind.",
+      "at": "32:28"
+    },
+    {
+      "index": 8,
+      "verdict": "present",
+      "why": "Head and shoulders in frame, face tilted downward with eyes lowered, one hand up near the cheek; shelving and books behind.",
+      "at": "37:44"
+    },
+    {
+      "index": 9,
+      "verdict": "present",
+      "why": "Head, face and shoulders clearly visible, hand raised to the side of the face, chair headrest and bookshelf behind.",
+      "at": "40:50"
+    },
+    {
+      "index": 10,
+      "verdict": "present",
+      "why": "Face and shoulders in frame with a phone held up in one hand and the other hand near the head; eyes lowered but head upright and clearly in the shot.",
+      "at": "48:36"
+    },
+    {
+      "index": 11,
+      "verdict": "present",
+      "why": "Person reclined in the chair with face toward the camera, one arm raised behind the head and a phone held up in the other hand.",
+      "at": "52:01"
+    },
+    {
+      "index": 12,
+      "verdict": "present",
+      "why": "Head and shoulders in frame, leaning back against the chair headrest, both hands holding a phone at the right of the frame.",
+      "at": "56:39"
+    },
+    {
+      "index": 13,
+      "verdict": "present",
+      "why": "Face and upper body clearly in frame, eyes down toward a phone held in one hand in front of the chest.",
+      "at": "59:52"
+    },
+    {
+      "index": 14,
+      "verdict": "present",
+      "why": "Head and torso in frame with one arm bent up behind the head and a phone held low in front; face visible and turned toward it.",
+      "at": "1:03:58"
+    }
+  ],
+  "summary": "Twelve of fifteen frames show the person clearly in the shot — face, head and shoulders, or (frame 4) the back of their head. Two early frames (0, 1) show a readable, empty room corner with nobody in it, and two more (2, 3) are unreadable at the edge where a person might be, so they are set aside. From frame 4 onward the person is continuously in frame, in several of the later ones leaning back with a phone but still upright and in the shot."
+}
