@@ -1,0 +1,13 @@
+{
+  "session_id": "2026-12-08-1703-saW6UcHhZJk",
+  "broadcast_id": "saW6UcHhZJk",
+  "url": "https://www.youtube.com/watch?v=saW6UcHhZJk",
+  "declared": null,
+  "seed": 408411208,
+  "frames": 15,
+  "threshold": 0.7,
+  "model": "gpt-5.4-mini",
+  "code_fingerprint": "ae3cecdf3eea5b2a",
+  "started_at": "2026-12-08T17:03:51+09:00",
+  "window": null
+}
