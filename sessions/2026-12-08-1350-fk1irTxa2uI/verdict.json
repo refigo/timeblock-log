@@ -1,0 +1,141 @@
+{
+  "session_id": "2026-12-08-1350-fk1irTxa2uI",
+  "verified_at": "2026-12-08T14:01:10+09:00",
+  "daystamp": "2026-12-08",
+  "verified_minutes": 39.5,
+  "presence_minutes": 39.5,
+  "window": null,
+  "window_ok": true,
+  "setting": null,
+  "broadcast_started_at": "2026-12-08T13:10",
+  "broadcast_id": "fk1irTxa2uI",
+  "claim_start": 0,
+  "claim_end": 2371,
+  "frames_outside_claim": 0,
+  "duration": 2371,
+  "title": "20261208-livework",
+  "seed": 1769381432,
+  "model": "gpt-5.4-mini",
+  "judge_model": "claude-code:claude-opus-5",
+  "code_fingerprint_at_start": "ae3cecdf3eea5b2a",
+  "code_fingerprint_at_verify": "ae3cecdf3eea5b2a",
+  "timestamps": [
+    188,
+    303,
+    445,
+    656,
+    671,
+    936,
+    1059,
+    1185,
+    1357,
+    1549,
+    1610,
+    1815,
+    1984,
+    2075,
+    2154
+  ],
+  "counts": {
+    "present": 15,
+    "absent": 0,
+    "ambiguous": 0
+  },
+  "presence_ratio": 1.0,
+  "threshold": 0.7,
+  "tier": "T2",
+  "passed": true,
+  "frames": [
+    {
+      "index": 0,
+      "verdict": "present",
+      "why": "Young man in a lilac shirt fills the frame, face toward the camera, pale wall and a glass panel behind him.",
+      "at": "3:08"
+    },
+    {
+      "index": 1,
+      "verdict": "present",
+      "why": "Same person, head and shoulders in frame, eyes lowered slightly, clearly visible.",
+      "at": "5:03"
+    },
+    {
+      "index": 2,
+      "verdict": "present",
+      "why": "Person centered in frame looking toward the camera, shoulders and shirt visible against the wall corner.",
+      "at": "7:25"
+    },
+    {
+      "index": 3,
+      "verdict": "present",
+      "why": "Face in frame with one hand raised to the mouth, wristwatch visible on that arm.",
+      "at": "10:56"
+    },
+    {
+      "index": 4,
+      "verdict": "present",
+      "why": "Person visible head-on, hand resting near the nose, watch on the wrist.",
+      "at": "11:11"
+    },
+    {
+      "index": 5,
+      "verdict": "present",
+      "why": "Head and shoulders in frame, gaze angled downward, lilac shirt visible.",
+      "at": "15:36"
+    },
+    {
+      "index": 6,
+      "verdict": "present",
+      "why": "Face and upper body clearly in the frame, looking toward the camera.",
+      "at": "17:39"
+    },
+    {
+      "index": 7,
+      "verdict": "present",
+      "why": "Person in frame, mouth open as if speaking, hand raised near the side of the head.",
+      "at": "19:45"
+    },
+    {
+      "index": 8,
+      "verdict": "present",
+      "why": "Head and shoulders fill the frame, eyes directed downward and to the side.",
+      "at": "22:37"
+    },
+    {
+      "index": 9,
+      "verdict": "present",
+      "why": "Face in frame with a hand up at the side of the head, slightly soft focus but plainly a person.",
+      "at": "25:49"
+    },
+    {
+      "index": 10,
+      "verdict": "present",
+      "why": "Person's head and shoulders centered in the frame, looking slightly down.",
+      "at": "26:50"
+    },
+    {
+      "index": 11,
+      "verdict": "present",
+      "why": "Face in frame, hand raised near the ear, wristwatch visible; mild motion blur but clearly a person.",
+      "at": "30:15"
+    },
+    {
+      "index": 12,
+      "verdict": "present",
+      "why": "Person in profile-ish turn, head and shoulders in frame, an earbud visible in the ear.",
+      "at": "33:04"
+    },
+    {
+      "index": 13,
+      "verdict": "present",
+      "why": "Head and shoulders in frame, face toward the camera against the pale wall.",
+      "at": "34:35"
+    },
+    {
+      "index": 14,
+      "verdict": "present",
+      "why": "Person turned to one side with a hand at the ear, face and shoulders clearly in frame.",
+      "at": "35:54"
+    }
+  ],
+  "summary": "All 15 frames clearly show the same person, head and shoulders in the shot, in the same lilac shirt against the same pale wall and glass panel. No absences and no unreadable frames; attendance is consistent across the whole sampled session."
+}
