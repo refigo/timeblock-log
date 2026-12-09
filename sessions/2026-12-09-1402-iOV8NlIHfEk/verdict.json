@@ -1,0 +1,141 @@
+{
+  "session_id": "2026-12-09-1402-iOV8NlIHfEk",
+  "verified_at": "2026-12-09T14:48:05+09:00",
+  "daystamp": "2026-12-09",
+  "verified_minutes": 146.2,
+  "presence_minutes": 146.2,
+  "window": null,
+  "window_ok": true,
+  "setting": null,
+  "broadcast_started_at": "2026-12-09T11:35",
+  "broadcast_id": "iOV8NlIHfEk",
+  "claim_start": 0,
+  "claim_end": 8770,
+  "frames_outside_claim": 0,
+  "duration": 8770,
+  "title": "20261209-llivework",
+  "seed": 3589726758,
+  "model": "gpt-5.4-mini",
+  "judge_model": "claude-code:claude-opus-5",
+  "code_fingerprint_at_start": "ae3cecdf3eea5b2a",
+  "code_fingerprint_at_verify": "ae3cecdf3eea5b2a",
+  "timestamps": [
+    289,
+    1019,
+    1363,
+    2021,
+    2755,
+    3420,
+    4107,
+    4196,
+    4661,
+    5340,
+    6099,
+    6746,
+    7017,
+    7411,
+    8307
+  ],
+  "counts": {
+    "present": 15,
+    "absent": 0,
+    "ambiguous": 0
+  },
+  "presence_ratio": 1.0,
+  "threshold": 0.7,
+  "tier": "T2",
+  "passed": true,
+  "frames": [
+    {
+      "index": 0,
+      "verdict": "present",
+      "why": "A person's head, shoulders and torso fill the center of the frame, facing the camera, in front of a pale wall and window.",
+      "at": "4:49"
+    },
+    {
+      "index": 1,
+      "verdict": "present",
+      "why": "Close view of a face looking downward with a hand raised near the mouth, chin resting on the fist.",
+      "at": "16:59"
+    },
+    {
+      "index": 2,
+      "verdict": "present",
+      "why": "Face and upper body centered in frame, looking slightly down toward the camera side, window at left.",
+      "at": "22:43"
+    },
+    {
+      "index": 3,
+      "verdict": "present",
+      "why": "Face visible looking down, one hand with a watch on the wrist raised to the chin.",
+      "at": "33:41"
+    },
+    {
+      "index": 4,
+      "verdict": "present",
+      "why": "Face fills most of the frame at close range, head and collar clearly visible.",
+      "at": "45:55"
+    },
+    {
+      "index": 5,
+      "verdict": "present",
+      "why": "Head and shoulders in frame, a hand with a watch held up against the mouth and chin.",
+      "at": "57:00"
+    },
+    {
+      "index": 6,
+      "verdict": "present",
+      "why": "Head and shoulders visible, face angled downward, light-colored shirt over a dark top.",
+      "at": "1:08:27"
+    },
+    {
+      "index": 7,
+      "verdict": "present",
+      "why": "Face and hair visible, head tilted down and slightly forward, shoulders at the bottom edge.",
+      "at": "1:09:56"
+    },
+    {
+      "index": 8,
+      "verdict": "present",
+      "why": "Face and upper body in frame, one hand raised near the mouth, chair back behind the shoulder.",
+      "at": "1:17:41"
+    },
+    {
+      "index": 9,
+      "verdict": "present",
+      "why": "Head and torso centered, face turned slightly toward the camera's lower left.",
+      "at": "1:29:00"
+    },
+    {
+      "index": 10,
+      "verdict": "present",
+      "why": "Face and shoulders visible on the left-center of the frame, head leaning forward and down.",
+      "at": "1:41:39"
+    },
+    {
+      "index": 11,
+      "verdict": "present",
+      "why": "Face close to the camera with a hand held under the chin, eyes directed to the side.",
+      "at": "1:52:26"
+    },
+    {
+      "index": 12,
+      "verdict": "present",
+      "why": "Head and upper chest centered in the frame, face angled slightly downward.",
+      "at": "1:56:57"
+    },
+    {
+      "index": 13,
+      "verdict": "present",
+      "why": "Face in frame with one arm raised, fingers at the temple and hairline.",
+      "at": "2:03:31"
+    },
+    {
+      "index": 14,
+      "verdict": "present",
+      "why": "Head and shoulders visible, face lowered, pale wall and window behind.",
+      "at": "2:18:27"
+    }
+  ],
+  "summary": "All 15 frames clearly show the same person in the shot — face and upper body visible throughout, in the same room with a window at left. No gaps and no unreadable frames."
+}
