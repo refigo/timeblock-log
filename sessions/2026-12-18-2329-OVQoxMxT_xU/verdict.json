@@ -1,0 +1,141 @@
+{
+  "session_id": "2026-12-18-2329-OVQoxMxT_xU",
+  "verified_at": "2026-12-19T00:07:46+09:00",
+  "daystamp": "2026-12-18",
+  "verified_minutes": 28.6,
+  "presence_minutes": 28.6,
+  "window": null,
+  "window_ok": true,
+  "setting": null,
+  "broadcast_started_at": "2026-12-18T23:28",
+  "broadcast_id": "OVQoxMxT_xU",
+  "claim_start": 0,
+  "claim_end": 1713,
+  "frames_outside_claim": 0,
+  "duration": 1713,
+  "title": "20261218-livework",
+  "seed": 2808990745,
+  "model": "gpt-5.4-mini",
+  "judge_model": "claude-code:claude-opus-5",
+  "code_fingerprint_at_start": "ae3cecdf3eea5b2a",
+  "code_fingerprint_at_verify": "ae3cecdf3eea5b2a",
+  "timestamps": [
+    66,
+    264,
+    296,
+    428,
+    555,
+    627,
+    801,
+    855,
+    937,
+    1036,
+    1196,
+    1266,
+    1350,
+    1502,
+    1574
+  ],
+  "counts": {
+    "present": 15,
+    "absent": 0,
+    "ambiguous": 0
+  },
+  "presence_ratio": 1.0,
+  "threshold": 0.7,
+  "tier": "T2",
+  "passed": true,
+  "frames": [
+    {
+      "index": 0,
+      "verdict": "present",
+      "why": "A man in a white top sits in frame facing the camera, holding a phone in one hand; bookshelf and ceiling AC unit behind him.",
+      "at": "1:06"
+    },
+    {
+      "index": 1,
+      "verdict": "present",
+      "why": "The same man is in frame, head lowered and tilted toward a phone held up in front of his face.",
+      "at": "4:24"
+    },
+    {
+      "index": 2,
+      "verdict": "present",
+      "why": "Man visible from the chest up, head angled down, a dark phone edge at the bottom of the frame.",
+      "at": "4:56"
+    },
+    {
+      "index": 3,
+      "verdict": "present",
+      "why": "Man seated in the chair, head and shoulders filling the center of the frame, looking slightly downward.",
+      "at": "7:08"
+    },
+    {
+      "index": 4,
+      "verdict": "present",
+      "why": "Head and shoulders in frame, face tilted down with eyes lowered; shelves and wall behind.",
+      "at": "9:15"
+    },
+    {
+      "index": 5,
+      "verdict": "present",
+      "why": "Man visible head and shoulders, face angled downward, seated against the bookshelf background.",
+      "at": "10:27"
+    },
+    {
+      "index": 6,
+      "verdict": "present",
+      "why": "Face and upper body clearly in frame, eyes directed downward.",
+      "at": "13:21"
+    },
+    {
+      "index": 7,
+      "verdict": "present",
+      "why": "Man in frame with one hand raised to his face; face and arm clearly visible.",
+      "at": "14:15"
+    },
+    {
+      "index": 8,
+      "verdict": "present",
+      "why": "Man seated facing the camera, head and torso centered in the frame.",
+      "at": "15:37"
+    },
+    {
+      "index": 9,
+      "verdict": "present",
+      "why": "Face and shoulders fill the middle of the frame; he is upright in the chair.",
+      "at": "17:16"
+    },
+    {
+      "index": 10,
+      "verdict": "present",
+      "why": "Man upright in frame, face toward the camera, white top and chair back visible.",
+      "at": "19:56"
+    },
+    {
+      "index": 11,
+      "verdict": "present",
+      "why": "Man in frame with one arm raised, hand on the back of his head; face plainly visible.",
+      "at": "21:06"
+    },
+    {
+      "index": 12,
+      "verdict": "present",
+      "why": "Head and upper body centered in the frame, facing the camera.",
+      "at": "22:30"
+    },
+    {
+      "index": 13,
+      "verdict": "present",
+      "why": "Face and shoulder large in the right half of the frame, closer to the camera than before.",
+      "at": "25:02"
+    },
+    {
+      "index": 14,
+      "verdict": "present",
+      "why": "Man's head and shoulder occupy the right of the frame, face toward the camera; chair and shelves behind.",
+      "at": "26:14"
+    }
+  ],
+  "summary": "All 15 frames clearly show the same person in the shot, seated in the same room throughout — early frames show him holding a phone, later ones show him upright and closer to the camera. No absent or unreadable frames; attendance is continuous across the sampled session."
+}
