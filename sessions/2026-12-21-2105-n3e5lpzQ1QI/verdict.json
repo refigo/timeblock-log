@@ -1,0 +1,141 @@
+{
+  "session_id": "2026-12-21-2105-n3e5lpzQ1QI",
+  "verified_at": "2026-12-21T21:26:40+09:00",
+  "daystamp": "2026-12-21",
+  "verified_minutes": 36.6,
+  "presence_minutes": 36.6,
+  "window": null,
+  "window_ok": true,
+  "setting": null,
+  "broadcast_started_at": "2026-12-21T20:28",
+  "broadcast_id": "n3e5lpzQ1QI",
+  "claim_start": 0,
+  "claim_end": 2197,
+  "frames_outside_claim": 0,
+  "duration": 2197,
+  "title": "20261221-livework",
+  "seed": 2040091375,
+  "model": "gpt-5.4-mini",
+  "judge_model": "claude-code:claude-opus-5",
+  "code_fingerprint_at_start": "ae3cecdf3eea5b2a",
+  "code_fingerprint_at_verify": "ae3cecdf3eea5b2a",
+  "timestamps": [
+    193,
+    331,
+    376,
+    492,
+    744,
+    793,
+    943,
+    1057,
+    1292,
+    1373,
+    1503,
+    1666,
+    1796,
+    1975,
+    2097
+  ],
+  "counts": {
+    "present": 15,
+    "absent": 0,
+    "ambiguous": 0
+  },
+  "presence_ratio": 1.0,
+  "threshold": 0.7,
+  "tier": "T2",
+  "passed": true,
+  "frames": [
+    {
+      "index": 0,
+      "verdict": "present",
+      "why": "A young man in a knit sweater fills the right of the frame, head tilted down, with a bookshelf and chair headrest behind him.",
+      "at": "3:13"
+    },
+    {
+      "index": 1,
+      "verdict": "present",
+      "why": "Same person facing the camera, head and shoulders clearly visible, one forearm reaching into the lower right of the frame.",
+      "at": "5:31"
+    },
+    {
+      "index": 2,
+      "verdict": "present",
+      "why": "Face and upper body in sharp view on the right side, bare forearm extending across the bottom right.",
+      "at": "6:16"
+    },
+    {
+      "index": 3,
+      "verdict": "present",
+      "why": "Person visible from the chest up, eyes lowered, hands joined at the lower right edge of the shot.",
+      "at": "8:12"
+    },
+    {
+      "index": 4,
+      "verdict": "present",
+      "why": "Face turned toward the camera with both forearms raised in front of the chest; clearly in the shot.",
+      "at": "12:24"
+    },
+    {
+      "index": 5,
+      "verdict": "present",
+      "why": "Head and shoulders occupy the right half of the frame, a hand visible at the bottom right.",
+      "at": "13:13"
+    },
+    {
+      "index": 6,
+      "verdict": "present",
+      "why": "Person leaning forward, head bowed low to the right with an earbud visible; shoulder and arm fill the frame.",
+      "at": "15:43"
+    },
+    {
+      "index": 7,
+      "verdict": "present",
+      "why": "Seated person centered in the frame, face toward the camera, holding a wrapped item in one hand.",
+      "at": "17:37"
+    },
+    {
+      "index": 8,
+      "verdict": "present",
+      "why": "Face and torso centered, one hand raised near the chin; chair back and shelving behind.",
+      "at": "21:32"
+    },
+    {
+      "index": 9,
+      "verdict": "present",
+      "why": "Person centered, holding a packaged snack up near the face; fully visible head and upper body.",
+      "at": "22:53"
+    },
+    {
+      "index": 10,
+      "verdict": "present",
+      "why": "Person seated center frame bringing food to the mouth, face clearly visible.",
+      "at": "25:03"
+    },
+    {
+      "index": 11,
+      "verdict": "present",
+      "why": "Face and shoulders clearly visible, one hand raised beside the head near the ear.",
+      "at": "27:46"
+    },
+    {
+      "index": 12,
+      "verdict": "present",
+      "why": "Person centered holding a clear bottle up at the right; head and upper body in full view.",
+      "at": "29:56"
+    },
+    {
+      "index": 13,
+      "verdict": "present",
+      "why": "Face visible with a hand held in front of the mouth; upper body fills the lower frame.",
+      "at": "32:55"
+    },
+    {
+      "index": 14,
+      "verdict": "present",
+      "why": "Person leaning to the left of the frame, hand at the mouth, face and sweater clearly visible.",
+      "at": "34:57"
+    }
+  ],
+  "summary": "All 15 frames clearly show the same person in the shot throughout the session, from about 3 minutes to 35 minutes in. Posture and activity vary — leaning forward, sitting back, eating a snack, holding a bottle — but the person is visible in every sampled frame. No absent or unreadable frames."
+}
